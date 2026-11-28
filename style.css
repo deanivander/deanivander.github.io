@@ -67,6 +67,8 @@ p{margin:0 0 16px}
 .panel{background:var(--t);border-radius:26px;padding:clamp(18px,3.2vw,40px);overflow:hidden}
 .panel img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;object-position:top center;border-radius:12px;box-shadow:0 24px 40px -24px rgba(20,33,61,.45);transition:transform .4s cubic-bezier(.2,.7,.2,1)}
 .proj:hover .panel img{transform:translateY(-6px)}
+.panel.bleed{padding:0}.panel.bleed img{box-shadow:none;border-radius:0}.proj:hover .panel.bleed img{transform:scale(1.03)}
+.cs-top .cover img.bleed{box-shadow:none}
 .proj h3{font-size:clamp(28px,3vw,38px);margin:0 0 10px}
 .proj .line{font-size:20px;color:var(--ink);margin-bottom:14px}
 .proj .role{font-size:16px;color:var(--mute);margin-bottom:18px}
@@ -100,7 +102,7 @@ p{margin:0 0 16px}
 .cs-top h1{font-size:clamp(38px,5.4vw,70px);max-width:15em}
 .cs-top .lead{font-size:21px;line-height:1.55;max-width:36em;margin:22px 0 44px;color:#3B4660}
 .cs-top .cover{margin:0}
-.cover img{display:block;width:100%;max-height:640px;object-fit:cover;object-position:top;border-radius:20px;background:#fff;box-shadow:0 30px 60px -30px rgba(20,33,61,.5)}
+.cover img{display:block;width:100%;height:auto;border-radius:20px;background:#fff;box-shadow:0 30px 60px -30px rgba(20,33,61,.5)}
 .cs-meta dl{margin-top:40px!important}
 .cs-meta dl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin:0;padding:0 0 32px;border-bottom:1px solid var(--line)}
 .cs-meta dt{font-size:15px;color:var(--mute)}
